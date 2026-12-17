@@ -1,0 +1,9 @@
+# Exclude server/config/repo metadata files from Cloudflare Static Assets uploads
+.git
+.github
+.assetsignore
+wrangler.jsonc
+worker.js
+functions
+README.md
+node_modules
