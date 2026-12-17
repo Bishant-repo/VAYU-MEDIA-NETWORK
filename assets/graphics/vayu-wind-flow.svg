@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" fill="none" preserveAspectRatio="none">
+  <path class="vayu-flow-line flow-line-1" d="M-120 560 C 260 520, 480 280, 860 310 C 1180 335, 1340 160, 1580 120" stroke="rgba(255,255,255,0.11)" stroke-width="1.2" fill="none"/>
+  <path class="vayu-flow-line flow-line-2" d="M-140 620 C 240 580, 560 340, 940 365 C 1220 385, 1380 220, 1600 185" stroke="rgba(255,90,31,0.34)" stroke-width="1.4" fill="none"/>
+  <path class="vayu-flow-line flow-line-3" d="M-80 480 C 310 440, 520 210, 900 245 C 1180 270, 1340 120, 1560 75" stroke="rgba(255,255,255,0.06)" stroke-width="1" fill="none"/>
+</svg>

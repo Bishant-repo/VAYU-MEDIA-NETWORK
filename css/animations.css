@@ -1,0 +1,138 @@
+/* ==========================================================================
+   VAYU MEDIA NETWORK — MOTION & REVEAL ARCHITECTURE
+   Inspired by air, movement, flow, and direction.
+   ========================================================================== */
+
+/* Scroll Indicator Air-Flow Loop */
+@keyframes vayuScrollPulse {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(220%);
+    opacity: 0;
+  }
+}
+
+.scroll-indicator__bar {
+  animation: vayuScrollPulse 2.1s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Subtle Continuous Marquee */
+@keyframes vayuMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.industries-marquee__track {
+  animation: vayuMarquee 32s linear infinite;
+}
+
+.industries-marquee:hover .industries-marquee__track {
+  animation-play-state: paused;
+}
+
+/* SVG Air-Flow Line Drift */
+@keyframes vayuWindDash {
+  0% {
+    stroke-dashoffset: 1800;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.vayu-wind-path {
+  stroke-dasharray: 1800;
+  stroke-dashoffset: 1800;
+  animation: vayuWindDash 4.2s var(--ease-expo) forwards;
+}
+
+.vayu-wind-path--delay {
+  animation-delay: 0.45s;
+}
+
+.vayu-wind-path--slow {
+  animation-duration: 5.4s;
+  animation-delay: 0.8s;
+}
+
+/* Mask-Based Image Reveal */
+.reveal-mask {
+  overflow: hidden;
+  position: relative;
+}
+
+.reveal-mask img {
+  will-change: transform;
+}
+
+/* Initial JS-Ready Hidden States (gracefully visible if JS is disabled) */
+.js-enabled [data-reveal="fade-up"] {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.js-enabled [data-reveal="stagger-item"] {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.js-enabled [data-reveal="mask"] {
+  clip-path: inset(0 0 100% 0);
+}
+
+.js-enabled .hero [data-hero-line] {
+  transform: translateY(105%);
+}
+
+.js-enabled .hero [data-hero-fade] {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Project Filter Visibility Transition */
+.project-card.is-hidden {
+  display: none;
+}
+
+/* ==========================================================================
+   REDUCED MOTION SUPPORT (WCAG & Performance)
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-enabled [data-reveal="fade-up"],
+  .js-enabled [data-reveal="stagger-item"],
+  .js-enabled .hero [data-hero-fade] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .js-enabled [data-reveal="mask"] {
+    clip-path: none !important;
+  }
+
+  .js-enabled .hero [data-hero-line] {
+    transform: none !important;
+  }
+
+  .vayu-cursor-dot,
+  .vayu-cursor-ring {
+    display: none !important;
+  }
+}

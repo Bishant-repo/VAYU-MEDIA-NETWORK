@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | Vayu Media Network</title>
+  <meta name="description" content="The page you are looking for has moved or does not exist. Return to Vayu Media Network." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#080808" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="page-transition" id="page-transition" aria-hidden="true"></div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="Vayu Media Network — Home">
+        <svg viewBox="0 0 210 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g transform="translate(2, 3)">
+            <path d="M4 7C8 7 10.5 10.5 14 20.5L19.5 34L32.5 6.5C34.5 2.5 37.5 2 39.5 3.5" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 22C10.5 25.5 22.5 21 35 13C37.5 11.5 40 12.8 39 15.8" stroke="#FF5A1F" stroke-width="2.4" stroke-linecap="round"/>
+          </g>
+          <text x="50" y="23" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="20" letter-spacing="0.16em">VAYU</text>
+          <text x="51" y="36" fill="#A0A0A0" font-family="Inter, sans-serif" font-weight="500" font-size="8" letter-spacing="0.26em">MEDIA NETWORK</text>
+        </svg>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="work.html" class="nav-link">Our Work</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn--primary nav-cta">
+          Let's Talk
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU DRAWER -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-menu__link">Home <span>01</span></a>
+      <a href="about.html" class="mobile-menu__link">About <span>02</span></a>
+      <a href="services.html" class="mobile-menu__link">Services <span>03</span></a>
+      <a href="work.html" class="mobile-menu__link">Our Work <span>04</span></a>
+      <a href="contact.html" class="mobile-menu__link">Contact <span>05</span></a>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a href="contact.html" class="btn btn--primary">Let's Talk</a>
+      <div class="mobile-menu__meta">
+        <a href="mailto:hello@vayumedianetwork.com" data-config-email>hello@vayumedianetwork.com</a>
+        <span data-config-location>Kathmandu, Nepal</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="error-stage">
+      <svg class="cta-band__flow" viewBox="0 0 1440 600" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path class="vayu-wind-path" d="M-80 460 C 280 420, 560 180, 960 220 C 1220 245, 1380 120, 1540 80" stroke="rgba(255,90,31,0.34)" stroke-width="1.4"/>
+        <path class="vayu-wind-path vayu-wind-path--delay" d="M-100 520 C 320 480, 620 260, 1000 290 C 1260 310, 1400 180, 1560 140" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      </svg>
+
+      <div class="container" style="position:relative;z-index:2;">
+        <span class="eyebrow eyebrow--accent">Error 404</span>
+        <div class="error-code" aria-hidden="true">404</div>
+        <h1 class="display-xl" style="margin-top:-1.5rem;margin-bottom:1.25rem;">
+          THIS SIGNAL DRIFTED <span class="text-accent">OFF COURSE.</span>
+        </h1>
+        <p class="lead-copy" style="margin-bottom:2.25rem;">
+          The page you requested could not be found. It may have been moved, renamed, or never existed — let's guide you back to Vayu Media Network.
+        </p>
+        <div class="btn-group">
+          <a href="index.html" class="btn btn--primary">
+            Return Home
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="work.html" class="btn btn--outline">Explore Our Work</a>
+          <a href="contact.html" class="btn btn--outline">Start a Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; <span data-config-year>2026</span> Vayu Media Network. All rights reserved.
+        </p>
+
+        <div class="powered-by" id="vayu-technology-labs">
+          <span class="powered-by__mark">
+            <img src="assets/graphics/vayu-tech-labs-mark.webp" alt="Vayu Technology Labs emblem" loading="lazy" width="32" height="32" />
+          </span>
+          <span class="powered-by__text">
+            <span class="powered-by__label">Powered by</span>
+            <span class="powered-by__name">Vayu Technology Labs</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/site-config.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
