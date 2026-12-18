@@ -1,8 +1,6 @@
 /**
- * VAYU MEDIA NETWORK — Editable Site Configuration
- * ------------------------------------------------
- * Update contact details, social URLs, team placeholders, and contact form endpoint here.
- * All pages read from this single configuration source so updates apply site-wide.
+ * VAYU MEDIA NETWORK — Editable Site Settings
+ * Update your contact details, social links, team slots, and form endpoint here.
  */
 window.VAYU_CONFIG = {
   brand: {
@@ -20,19 +18,19 @@ window.VAYU_CONFIG = {
     }
   },
 
-  // Replace placeholder values below with your official agency contact information
+  // Replace these placeholders with your real contact details
   contact: {
     email: "hello@vayumedianetwork.com",
-    emailNote: "Editable placeholder — update in /data/site-config.js",
+    emailNote: "Update your email in /data/site-config.js",
     phone: "+977 01-000-0000",
     phoneHref: "tel:+977010000000",
-    phoneNote: "Editable placeholder — update in /data/site-config.js",
+    phoneNote: "Update your phone number in /data/site-config.js",
     location: "Kathmandu, Nepal",
-    locationSubtext: "Partnering with ambitious brands across Nepal & worldwide",
-    availability: "Sun – Fri, 10:00 – 18:00 NPT (UTC+5:45)"
+    locationSubtext: "Working with businesses in Nepal and worldwide",
+    availability: "Sun – Fri, 10:00 AM – 6:00 PM (Nepal Time)"
   },
 
-  // Replace placeholder profile URLs with official Vayu Media Network social links
+  // Replace these links with your real social media pages
   socials: [
     {
       name: "Instagram",
@@ -56,49 +54,34 @@ window.VAYU_CONFIG = {
     }
   ],
 
-  /**
-   * Contact Form Submission Configuration (Cloudflare Pages Free Tier Compatible)
-   * -----------------------------------------------------------------------------
-   * Option A (Recommended for zero-backend static hosting):
-   *   Set `mode: "external"` and provide a free Formspree or Web3Forms endpoint URL.
-   *   Example Formspree: "https://formspree.io/f/YOUR_FORM_ID"
-   *   Example Web3Forms: "https://api.web3forms.com/submit" (requires public access_key)
-   *
-   * Option B (Cloudflare Pages Function included at /functions/api/contact.js):
-   *   Set `mode: "cloudflare"` and `endpoint: "/api/contact"`.
-   *   Configure CONTACT_FORWARD_URL or RESEND_API_KEY in Cloudflare Pages environment variables.
-   *
-   * NOTE: The form will NEVER display a false success confirmation unless an actual HTTP 2xx
-   * response is received from the configured endpoint.
-   */
   contactForm: {
     mode: "cloudflare",
     endpoint: "/api/contact",
     externalFallbackHint:
-      "To activate live email delivery on Cloudflare Pages Free tier, set a free Formspree/Web3Forms endpoint in /data/site-config.js or configure environment variables for /functions/api/contact.js."
+      "To turn on live email delivery, add your email service key in Cloudflare settings or set a free Formspree URL in /data/site-config.js."
   },
 
-  // Editable Team Placeholders for the About Page (replace with real team profiles)
+  // Editable Team Slots for the About Page
   team: [
     {
-      role: "Creative Direction & Brand Systems",
-      namePlaceholder: "Creative Director — Profile Slot",
-      focus: "Brand positioning, visual identity architecture, and campaign art direction."
+      role: "Creative Direction & Design",
+      namePlaceholder: "Creative Director — Open Slot",
+      focus: "Leads brand look, visual style, and creative ideas for every project."
     },
     {
       role: "Strategy & Digital Growth",
-      namePlaceholder: "Strategy Lead — Profile Slot",
-      focus: "Audience research, digital campaign architecture, and performance optimization."
+      namePlaceholder: "Strategy Lead — Open Slot",
+      focus: "Plans marketing goals, target audiences, and smart ways to grow your brand."
     },
     {
-      role: "Production & Cinematography",
-      namePlaceholder: "Lead Producer / Director — Profile Slot",
-      focus: "Commercial photography, brand films, short-form motion, and studio lighting."
+      role: "Photo & Video Production",
+      namePlaceholder: "Lead Producer — Open Slot",
+      focus: "Directs commercial photos, brand videos, reels, and studio shoots."
     },
     {
-      role: "Social & Editorial Systems",
-      namePlaceholder: "Content & Community Lead — Profile Slot",
-      focus: "Editorial calendars, platform storytelling, copywriting, and channel management."
+      role: "Social Media & Content",
+      namePlaceholder: "Content & Social Lead — Open Slot",
+      focus: "Manages posting plans, writing, captions, and daily social media pages."
     }
   ]
 };

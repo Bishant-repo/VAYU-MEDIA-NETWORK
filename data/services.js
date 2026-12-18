@@ -1,5 +1,5 @@
 /**
- * VAYU MEDIA NETWORK — Services Architecture Data
+ * VAYU MEDIA NETWORK — Services Data (Clear, Simple English)
  */
 window.VAYU_SERVICES = [
   {
@@ -7,23 +7,23 @@ window.VAYU_SERVICES = [
     id: "digital-brand-presence",
     title: "DIGITAL BRAND PRESENCE",
     shortTitle: "Digital Brand Presence",
-    headline: "Identity engineered to hold attention.",
+    headline: "A strong brand look people remember.",
     summary:
-      "Brand positioning, digital identity, professional website presence, and brand consistency across every customer touchpoint.",
+      "Brand positioning, visual identity, professional websites, and a clean look across every platform.",
     description:
-      "A business without a coherent digital identity competes on price alone. We define how your brand speaks, looks, and behaves online — from positioning frameworks and visual identity systems to flagship websites built for speed, clarity, and authority.",
+      "When your business looks clear and professional online, people trust you faster. We help you shape your brand identity, design a modern website, and keep your style consistent everywhere customers find you.",
     deliverables: [
-      "Brand Positioning & Verbal Identity",
-      "Visual Identity & Design Systems",
-      "Flagship Website Design & Development",
-      "Digital Brand Guidelines & Asset Kits",
-      "Cross-Channel Brand Consistency Audit"
+      "Clear Brand Positioning & Voice",
+      "Visual Identity & Brand Design System",
+      "Modern, Fast Website Design & Build",
+      "Brand Style Guide & Ready-to-Use Assets",
+      "Full Checkup of Your Current Online Presence"
     ],
     businessValue:
-      "Transforms first impressions into instant credibility, allowing ambitious businesses in Nepal and abroad to command higher trust from day one.",
+      "Makes a strong first impression so businesses in Nepal and abroad look trustworthy and stand out from day one.",
     image: "assets/images/service_brand_presence.webp",
     imageAlt:
-      "Minimalist matte charcoal stationery, blind-debossed linen packaging, and brass scale resting on dark volcanic stone under directional studio light",
+      "Dark minimalist stationery, textured box packaging, and brass ruler on stone under soft studio light",
     layoutStyle: "editorial-split"
   },
   {
@@ -31,23 +31,23 @@ window.VAYU_SERVICES = [
     id: "social-media-management",
     title: "SOCIAL MEDIA MANAGEMENT",
     shortTitle: "Social Media Management",
-    headline: "Channels managed like living publications.",
+    headline: "Active social pages built to grow.",
     summary:
-      "Instagram, Facebook, TikTok, LinkedIn, community management, content publishing, and scheduling.",
+      "Instagram, Facebook, TikTok, LinkedIn, daily posting, scheduling, and replying to your community.",
     description:
-      "Social platforms reward consistency, cultural fluency, and visual discipline. We take ownership of your day-to-day social presence — structuring channel aesthetics, managing active communities, and keeping your brand present where your audience actually spends time.",
+      "Staying active on social media takes time and steady effort. We run your social channels for you — planning your feed, publishing on schedule, replying to comments and messages, and keeping your audience engaged.",
     deliverables: [
       "Instagram, Facebook, TikTok & LinkedIn Management",
-      "Monthly Publishing & Scheduling Operations",
-      "Active Community & Inquiry Moderation",
-      "Platform-Specific Format Adaptation",
-      "Monthly Channel Health & Engagement Reporting"
+      "Monthly Posting & Scheduling",
+      "Community Replies & Comment Care",
+      "Content Sized Right for Every Platform",
+      "Clear Monthly Growth & Reach Reports"
     ],
     businessValue:
-      "Removes the burden of inconsistent posting and builds a recognizable, reliable daily presence that turns passive followers into repeat customers.",
+      "Saves your team hours every week while keeping your brand active, friendly, and easy to recognize online.",
     image: "assets/images/service_social_media.webp",
     imageAlt:
-      "Studio gimbal cinema camera rig and warm LED tube lighting filming a dark ceramic espresso pour for vertical social media production",
+      "Studio camera rig and warm lights filming fresh coffee pouring into a dark cup for social media video",
     layoutStyle: "offset-feature"
   },
   {
@@ -55,23 +55,23 @@ window.VAYU_SERVICES = [
     id: "content-creation",
     title: "CONTENT CREATION",
     shortTitle: "Content Creation",
-    headline: "Commercial craft built for modern feeds.",
+    headline: "Photos and videos that stop the scroll.",
     summary:
-      "Commercial photography, videography, reels, graphic design, creative campaigns, and visual storytelling.",
+      "Commercial photography, videography, reels, graphic design, creative campaigns, and visual stories.",
     description:
-      "Templates and generic visuals disappear in half a second. Our production team approaches every frame with commercial lighting, intentional art direction, and narrative pacing — creating original photography, short-form reels, brand films, and graphic campaigns tailored to your industry.",
+      "Basic stock photos get skipped in a second. Our creative team shoots original photos, short reels, brand videos, and clean graphic designs made specifically for your business and your customers.",
     deliverables: [
-      "Commercial Product & Hospitality Photography",
-      "Brand Films, Short-Form Reels & Motion Edits",
-      "Campaign Art Direction & Set Styling",
-      "Editorial Graphic Design & Carousel Systems",
-      "Post-Production Color Grading & Sound Design"
+      "Product, Food & Space Photography",
+      "Brand Videos, Short Reels & Motion Edits",
+      "Creative Shoot Planning & Styling",
+      "Social Graphics & Campaign Visuals",
+      "Color Editing, Finishing & Sound Design"
     ],
     businessValue:
-      "Elevates perceived brand value immediately with ownable, studio-grade visuals that separate your business from crowded local and global competitors.",
+      "Gives your business sharp, original visuals that make your products and services look higher quality right away.",
     image: "assets/images/service_content_creation.webp",
     imageAlt:
-      "Cinematographer operating a cinema camera on a studio dolly track beneath warm tungsten key lighting in a dark cyclorama stage",
+      "Filmmaker adjusting a cinema camera on a track under warm studio lights in a dark room",
     layoutStyle: "cinematic-wide"
   },
   {
@@ -79,23 +79,23 @@ window.VAYU_SERVICES = [
     id: "digital-marketing",
     title: "DIGITAL MARKETING",
     shortTitle: "Digital Marketing",
-    headline: "Creative precision meets measurable reach.",
+    headline: "Smart ads that reach the right people.",
     summary:
-      "Digital advertising, paid social campaigns, audience targeting, campaign optimization, and analytics.",
+      "Online ads, paid social campaigns, audience targeting, campaign testing, and clear results tracking.",
     description:
-      "Strong creative deserves strategic distribution. We architect paid media campaigns that pair scroll-stopping visuals with disciplined audience segmentation, conversion tracking, and continuous optimization — focusing spend where it generates real business momentum.",
+      "Great content works best when the right customers actually see it. We set up and manage targeted ads on Meta, TikTok, LinkedIn, and Google — testing what works and improving your campaigns so every rupee or dollar works harder.",
     deliverables: [
-      "Paid Social Campaign Architecture (Meta, TikTok, LinkedIn)",
-      "Search & Performance Advertising Strategy",
-      "Audience Segmentation & Retargeting Funnels",
-      "Creative A/B Testing & Bid Optimization",
-      "Transparent Analytics & Performance Reviews"
+      "Paid Ads on Instagram, Facebook, TikTok & LinkedIn",
+      "Search & Online Ad Campaigns",
+      "Smart Audience Targeting & Retargeting",
+      "Ad Testing & Ongoing Improvements",
+      "Easy-to-Read Reports & Analytics"
     ],
     businessValue:
-      "Replaces guesswork ad boosting with structured acquisition systems that connect creative storytelling directly to qualified leads and revenue.",
+      "Replaces random post boosting with focused campaigns that bring real leads, inquiries, and sales.",
     image: "assets/images/service_digital_marketing.webp",
     imageAlt:
-      "Minimalist dark strategy workspace with warm architect lamp casting a focused orange prism beam across slate stone beside a linen journal",
+      "Dark modern desk with warm lamp casting a crisp orange light beam beside a notebook",
     layoutStyle: "monolith-contrast"
   },
   {
@@ -103,23 +103,23 @@ window.VAYU_SERVICES = [
     id: "content-strategy-management",
     title: "CONTENT STRATEGY & MANAGEMENT",
     shortTitle: "Content Strategy & Management",
-    headline: "Every piece of content serves a larger narrative.",
+    headline: "A clear plan behind every single post.",
     summary:
-      "Content calendars, copywriting, campaign planning, content publishing, and brand storytelling.",
+      "Content calendars, copywriting, campaign planning, publishing, and clear brand storytelling.",
     description:
-      "Volume without direction creates noise. We build clear editorial architectures — aligning seasonal campaigns, brand pillars, sharp copywriting, and multi-month calendars so every photo, reel, caption, and launch reinforces a single unmistakable brand position.",
+      "Posting random updates without a plan rarely brings results. We build a clear monthly content calendar, write sharp captions and campaign copy, and organize launches so every post supports your business goals.",
     deliverables: [
-      "Editorial Strategy & Brand Narrative Pillars",
-      "Multi-Month Content Calendars & Campaign Roadmaps",
-      "Brand Copywriting, Captions & Campaign Messaging",
-      "Product & Seasonal Launch Planning",
-      "End-to-End Content Publishing Workflows"
+      "Clear Brand Messaging & Content Themes",
+      "Monthly Content Calendars & Launch Plans",
+      "Copywriting for Websites, Ads & Captions",
+      "Seasonal & Product Campaign Planning",
+      "Smooth Publishing from Draft to Live"
     ],
     businessValue:
-      "Gives leadership clear visibility into what is launching next while ensuring every channel speaks with one coherent, persuasive voice.",
+      "Gives you a clear view of what is going live next while keeping your brand message simple and consistent.",
     image: "assets/images/service_content_strategy.webp",
     imageAlt:
-      "Overhead view of printed monochrome photography contact sheets, black inspection loupe, fountain pen, and dark linen notebook on charcoal stone",
+      "Photo sheets, black magnifying loupe, pen, and open notebook arranged on a dark stone table",
     layoutStyle: "editorial-reverse"
   }
 ];

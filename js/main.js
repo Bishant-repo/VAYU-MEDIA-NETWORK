@@ -91,7 +91,7 @@
                       <h2 class="display-lg" id="heading-${svc.id}" style="margin-top:1rem;">${svc.headline}</h2>
                       <div style="margin-top:2rem;">
                         <a href="${ctaHref}" class="btn btn--primary btn--magnetic">
-                          Inquire About ${svc.shortTitle}
+                          Ask About ${svc.shortTitle}
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
                         </a>
                       </div>
@@ -102,7 +102,7 @@
                         ${svc.deliverables.map((d) => `<li>${d}</li>`).join("")}
                       </ul>
                       <div class="service-detail__value">
-                        <strong>Business Value</strong>
+                        <strong>How It Helps Your Business</strong>
                         ${svc.businessValue}
                       </div>
                     </div>
@@ -126,12 +126,12 @@
                     ${svc.deliverables.map((d) => `<li>${d}</li>`).join("")}
                   </ul>
                   <div class="service-detail__value">
-                    <strong>Business Value</strong>
+                    <strong>How It Helps Your Business</strong>
                     ${svc.businessValue}
                   </div>
                   <div style="margin-top:2rem;">
                     <a href="${ctaHref}" class="btn btn--outline btn--magnetic">
-                      Start with ${svc.shortTitle}
+                      Get Started with ${svc.shortTitle}
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
                     </a>
                   </div>
@@ -142,7 +142,7 @@
                   </div>
                   <div class="editorial-caption">
                     <span>${svc.number} / ${svc.shortTitle}</span>
-                    <span>Vayu Production Standard</span>
+                    <span>Vayu Media Network</span>
                   </div>
                 </div>
               </div>

@@ -1,11 +1,20 @@
 /**
- * VAYU MEDIA NETWORK — Contact Form Validation & Real Submission Handler
- * Never displays a fake success state unless the configured endpoint actually responds 2xx.
+ * VAYU MEDIA NETWORK — Contact Form Validation & Safe Submission Handler
+ * Uses HTML escaping for status output and never shows fake success.
  */
 (function () {
   "use strict";
 
   const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
 
   function setFieldError(fieldWrap, message) {
     if (!fieldWrap) return;
@@ -72,21 +81,21 @@
     }
 
     if (!email.value.trim() || !EMAIL_REGEX.test(email.value.trim())) {
-      setFieldError(email.closest(".form-field"), "Please enter a valid work or personal email address.");
+      setFieldError(email.closest(".form-field"), "Please enter a valid email address.");
       valid = false;
     } else {
       setFieldError(email.closest(".form-field"), "");
     }
 
     if (phone.value.trim() && phone.value.trim().length < 7) {
-      setFieldError(phone.closest(".form-field"), "If provided, please enter a valid phone number.");
+      setFieldError(phone.closest(".form-field"), "Please enter a valid phone number, or leave it blank.");
       valid = false;
     } else {
       setFieldError(phone.closest(".form-field"), "");
     }
 
     if (!service.value) {
-      setFieldError(service.closest(".form-field"), "Please select the service you are interested in.");
+      setFieldError(service.closest(".form-field"), "Please choose the service you need.");
       valid = false;
     } else {
       setFieldError(service.closest(".form-field"), "");
@@ -95,7 +104,7 @@
     if (!description.value.trim() || description.value.trim().length < 15) {
       setFieldError(
         description.closest(".form-field"),
-        "Please share a brief overview of your project (at least 15 characters)."
+        "Please write a short note about your project (at least 15 characters)."
       );
       valid = false;
     } else {
@@ -114,9 +123,8 @@
 
       const statusEl = document.getElementById("form-status");
       const submitBtn = document.getElementById("contact-submit-btn");
-      const defaultBtnHTML = submitBtn ? submitBtn.innerHTML : "Send Inquiry";
+      const defaultBtnHTML = submitBtn ? submitBtn.innerHTML : "Send Message";
 
-      // Clear individual errors as user edits
       form.querySelectorAll("input, select, textarea").forEach((input) => {
         input.addEventListener("input", () => {
           setFieldError(input.closest(".form-field"), "");
@@ -130,7 +138,7 @@
           showStatus(
             statusEl,
             "error",
-            "<strong>Please review the highlighted fields</strong> before submitting your inquiry."
+            "<strong>Please check the highlighted boxes</strong> before sending your message."
           );
           const firstError = form.querySelector(".has-error input, .has-error select, .has-error textarea");
           if (firstError) firstError.focus();
@@ -141,12 +149,13 @@
         const formCfg = cfg.contactForm || {};
         const endpoint = formCfg.endpoint;
         const contactEmail = (cfg.contact && cfg.contact.email) || "hello@vayumedianetwork.com";
+        const safeEmail = escapeHtml(contactEmail);
 
         if (!endpoint) {
           showStatus(
             statusEl,
             "error",
-            `<strong>Form endpoint not configured yet.</strong> Please email us directly at <a href="mailto:${contactEmail}" style="text-decoration:underline;color:#fff;">${contactEmail}</a>.`
+            `<strong>Form is not connected yet.</strong> Please email us directly at <a href="mailto:${safeEmail}" style="text-decoration:underline;color:#fff;">${safeEmail}</a>.`
           );
           return;
         }
@@ -165,9 +174,9 @@
 
         if (submitBtn) {
           submitBtn.disabled = true;
-          submitBtn.textContent = "Sending Inquiry...";
+          submitBtn.textContent = "Sending...";
         }
-        showStatus(statusEl, "info", "Transmitting your project brief securely...");
+        showStatus(statusEl, "info", "Sending your message...");
 
         try {
           const response = await fetch(endpoint, {
@@ -190,24 +199,25 @@
             showStatus(
               statusEl,
               "success",
-              `<strong>Inquiry received.</strong> Thank you, ${payload.fullName}. Our team at Vayu Media Network will review your brief and follow up at ${payload.email}.`
+              `<strong>Message sent!</strong> Thank you, ${escapeHtml(payload.fullName)}. Our team will read your message and reply to ${escapeHtml(payload.email)}.`
             );
             form.reset();
           } else {
-            const serverMsg =
+            const serverMsg = escapeHtml(
               (data && (data.error || data.message)) ||
-              `Server responded with status ${response.status}.`;
+                `Server returned status ${response.status}.`
+            );
             showStatus(
               statusEl,
               "error",
-              `<strong>Submission could not be completed.</strong> ${serverMsg}<br/>You can reach us directly at <a href="mailto:${contactEmail}" style="text-decoration:underline;color:#fff;">${contactEmail}</a>.`
+              `<strong>Could not send your message right now.</strong> ${serverMsg}<br/>You can email us directly at <a href="mailto:${safeEmail}" style="text-decoration:underline;color:#fff;">${safeEmail}</a>.`
             );
           }
         } catch (_networkErr) {
           showStatus(
             statusEl,
             "error",
-            `<strong>Delivery endpoint unreachable in this environment.</strong> ${formCfg.externalFallbackHint || ""}<br/>In the meantime, send your brief directly to <a href="mailto:${contactEmail}" style="text-decoration:underline;color:#fff;">${contactEmail}</a>.`
+            `<strong>Could not reach the form server right now.</strong> ${escapeHtml(formCfg.externalFallbackHint || "")}<br/>Please email us directly at <a href="mailto:${safeEmail}" style="text-decoration:underline;color:#fff;">${safeEmail}</a>.`
           );
         } finally {
           if (submitBtn) {

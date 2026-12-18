@@ -1,5 +1,5 @@
 /**
- * VAYU MEDIA NETWORK — Portfolio Grid, Filtering & Project Case Study Drawer
+ * VAYU MEDIA NETWORK — Portfolio Grid, Filtering & Easy Project Details Modal
  */
 (function () {
   "use strict";
@@ -16,7 +16,7 @@
         data-cursor="view"
         tabindex="0"
         role="button"
-        aria-label="Open concept project details for ${project.name}"
+        aria-label="Open project details for ${project.name}"
       >
         <div class="project-card__media reveal-mask" data-reveal="mask">
           <span class="project-card__badge"><span>●</span> ${project.badge}</span>
@@ -32,6 +32,10 @@
           <div>
             <h3 class="project-card__title">${project.name}</h3>
             <p class="project-card__subtitle">${project.subtitle}</p>
+            <span class="project-card__cta">
+              View Project Details
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </span>
           </div>
           <div class="project-card__tags">
             <span>${project.industry}</span>
@@ -96,11 +100,11 @@
             <div class="spec-val">${project.industry}</div>
           </div>
           <div>
-            <div class="spec-label">Context</div>
+            <div class="spec-label">Type</div>
             <div class="spec-val">${project.locationContext}</div>
           </div>
           <div>
-            <div class="spec-label">Services Involved</div>
+            <div class="spec-label">Services Used</div>
             <div class="spec-val">${project.services.join(" · ")}</div>
           </div>
         </div>
@@ -120,34 +124,34 @@
 
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;padding-top:1.5rem;border-top:1px solid var(--border);">
           <div>
-            <div class="spec-label">Creative Direction</div>
+            <div class="spec-label">Creative Style</div>
             <p class="body-copy">${project.creativeDirection}</p>
           </div>
           <div>
-            <div class="spec-label">Strategic Approach</div>
+            <div class="spec-label">Our Approach</div>
             <p class="body-copy">${project.approach}</p>
           </div>
         </div>
 
         <div style="padding-top:1.5rem;border-top:1px solid var(--border);">
-          <div class="spec-label">Concept Deliverables</div>
+          <div class="spec-label">What's Included</div>
           <ul class="service-detail__deliverables" style="margin-top:0.75rem;padding-top:0;border-top:none;">
             ${project.deliverables.map((d) => `<li>${d}</li>`).join("")}
           </ul>
         </div>
 
         <div class="concept-disclaimer" style="margin-bottom:0;">
-          <strong>TRANSPARENCY NOTE</strong>
-          <span>This showcase is an original Vayu Media Network concept project demonstrating creative direction and production capability. It does not represent a past commercial client engagement.</span>
+          <strong>HONEST NOTE</strong>
+          <span>This is a Vayu Media Network concept project made to show our creative style and quality. It is not a past client job.</span>
         </div>
 
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.25rem;padding-top:1.5rem;border-top:1px solid var(--border);">
           <a href="contact.html?service=${encodeURIComponent(project.services[0])}" class="btn btn--primary">
-            Build Something Like This
+            Start a Similar Project
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
           </a>
           <button type="button" class="btn btn--outline" data-next-project="${nextProject.id}">
-            Next Concept: ${nextProject.name}
+            Next Project: ${nextProject.name}
           </button>
         </div>
       `;
@@ -229,7 +233,6 @@
           const show = filter === "all" || cat === filter;
           card.classList.toggle("is-hidden", !show);
 
-          // Reset asymmetrical class cleanly when filtered so no orphan gaps appear
           if (filter !== "all" && show) {
             card.style.gridColumn = "span 6";
             card.style.marginTop = "0";
@@ -244,7 +247,7 @@
               window.gsap.fromTo(
                 card,
                 { opacity: 0, y: 20 },
-                { opacity: 1, y: 0, duration: 0.55, delay: i * 0.04, ease: "power3.out" }
+                { opacity: 1, y: 0, duration: 0.5, delay: i * 0.04, ease: "power3.out" }
               );
             }
           }
@@ -272,7 +275,6 @@
         bindCardInteractions(archiveGrid);
         initFiltering(archiveGrid);
 
-        // Deep-link hash support (e.g. work.html#katha-retreats)
         const hashId = window.location.hash.replace("#", "");
         if (hashId && projects.some((p) => p.id === hashId)) {
           window.setTimeout(() => openProjectModal(hashId), 350);

@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vayu Media Network — Creative Digital Growth Partner | Nepal &amp; Worldwide</title>
-  <meta name="description" content="Vayu Media Network is an independent creative digital agency helping ambitious businesses in Nepal and worldwide establish, manage, and grow their digital presence." />
+  <title>Vayu Media Network — Creative Digital Agency | Nepal &amp; Worldwide</title>
+  <meta name="description" content="Vayu Media Network helps businesses in Nepal and worldwide build their brand, manage social media, create great content, and grow online." />
   <link rel="canonical" href="https://vayumedianetwork.com/" />
   <meta name="theme-color" content="#080808" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Vayu Media Network — We Make Brands Impossible to Ignore" />
-  <meta property="og:description" content="Creative digital marketing, branding, social media management, and commercial content production for ambitious businesses." />
+  <meta property="og:description" content="Creative branding, social media management, photo and video content, and online marketing for growing businesses." />
   <meta property="og:url" content="https://vayumedianetwork.com/" />
   <meta property="og:image" content="assets/images/hero_campaign.webp" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,12 +18,10 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="manifest.webmanifest" />
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Preload Hero LCP Image -->
   <link rel="preload" as="image" href="assets/images/hero_campaign.webp" type="image/webp" />
 
   <script>document.documentElement.classList.add('js-enabled');</script>
@@ -33,7 +30,6 @@
   <link rel="stylesheet" href="css/animations.css" />
   <link rel="stylesheet" href="css/responsive.css" />
 
-  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,7 +37,7 @@
     "name": "Vayu Media Network",
     "url": "https://vayumedianetwork.com",
     "logo": "https://vayumedianetwork.com/assets/graphics/vayu-logo.svg",
-    "description": "Independent creative digital growth partner specializing in digital brand presence, social media management, content creation, digital marketing, and content strategy.",
+    "description": "Creative digital agency helping businesses with branding, social media management, content creation, digital marketing, and content strategy.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Kathmandu",
@@ -58,14 +54,15 @@
   <header class="site-header" role="banner">
     <div class="container nav-inner">
       <a href="index.html" class="brand-logo" aria-label="Vayu Media Network — Home">
-        <svg viewBox="0 0 210 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g transform="translate(2, 3)">
-            <path d="M4 7C8 7 10.5 10.5 14 20.5L19.5 34L32.5 6.5C34.5 2.5 37.5 2 39.5 3.5" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M2 22C10.5 25.5 22.5 21 35 13C37.5 11.5 40 12.8 39 15.8" stroke="#FF5A1F" stroke-width="2.4" stroke-linecap="round"/>
-          </g>
-          <text x="50" y="23" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="20" letter-spacing="0.16em">VAYU</text>
-          <text x="51" y="36" fill="#A0A0A0" font-family="Inter, sans-serif" font-weight="500" font-size="8" letter-spacing="0.26em">MEDIA NETWORK</text>
+        <svg class="brand-logo__icon" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="46" height="46" rx="8" fill="#141414" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <path d="M9 12C13 12 15.5 15.5 19 25.5L23.5 36.5L35 12C36.8 8.5 39.2 8 41 9.2" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 25.5C15 28.8 25.8 24.8 37 17.2C39.2 15.8 41.2 17 40.4 19.6" stroke="#FF5A1F" stroke-width="2.5" stroke-linecap="round"/>
         </svg>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">VAYU</span>
+          <span class="brand-logo__sub">MEDIA NETWORK</span>
+        </span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
@@ -82,8 +79,11 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
         </a>
         <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__label">Menu</span>
+          <span class="nav-toggle__bars" aria-hidden="true">
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+          </span>
         </button>
       </div>
     </div>
@@ -109,16 +109,15 @@
 
   <main id="main-content">
     <!-- SECTION A: CINEMATIC HERO -->
-    <section class="hero" aria-label="Introduction">
+    <section class="hero" aria-label="Welcome to Vayu Media Network">
       <div class="hero__media" aria-hidden="true">
         <img
           src="assets/images/hero_campaign.webp"
-          alt="Film director adjusting a cinema camera lens amidst warm amber rim lighting and sculpted wisps of studio haze"
+          alt="Film director adjusting a cinema camera under warm orange studio lights"
           class="hero__img"
           fetchpriority="high"
         />
         <div class="hero__scrim"></div>
-        <!-- Vayu Air & Flow Vector Motion Curves -->
         <svg class="hero__flow-svg" viewBox="0 0 1440 820" fill="none" preserveAspectRatio="none">
           <path class="vayu-wind-path" d="M-80 650 C 280 600, 520 340, 880 375 C 1180 405, 1340 210, 1540 160" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
           <path class="vayu-wind-path vayu-wind-path--delay" d="M-120 710 C 260 665, 580 410, 960 440 C 1220 460, 1370 285, 1560 235" stroke="rgba(255,90,31,0.42)" stroke-width="1.4"/>
@@ -127,9 +126,19 @@
       </div>
 
       <div class="container hero__content">
+        <!-- Prominent Front-Page Brand Identity (Clearly Visible on Phone & Laptop) -->
         <div class="hero__top-meta" data-hero-fade>
-          <span class="eyebrow">Independent Creative Digital Agency</span>
-          <span class="hero__location-tag">Kathmandu · Worldwide</span>
+          <div class="hero__brand-banner">
+            <svg class="hero__brand-icon" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="46" height="46" rx="8" fill="#080808" stroke="rgba(255,90,31,0.45)" stroke-width="1"/>
+              <path d="M9 12C13 12 15.5 15.5 19 25.5L23.5 36.5L35 12C36.8 8.5 39.2 8 41 9.2" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7 25.5C15 28.8 25.8 24.8 37 17.2C39.2 15.8 41.2 17 40.4 19.6" stroke="#FF5A1F" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <div class="hero__brand-copy">
+              <span class="hero__brand-name">VAYU MEDIA NETWORK</span>
+              <span class="hero__brand-role">Creative Digital Agency · Nepal &amp; Worldwide</span>
+            </div>
+          </div>
         </div>
 
         <h1 class="display-hero hero__headline">
@@ -140,7 +149,7 @@
 
         <div class="hero__bottom" data-hero-fade>
           <p class="hero__subcopy">
-            From building your digital identity to creating content that connects, we help ambitious businesses stand out, stay relevant, and grow.
+            From building your online identity to creating photos, videos, and marketing that connect, we help growing businesses stand out and succeed.
           </p>
 
           <div class="btn-group">
@@ -153,7 +162,7 @@
             </a>
           </div>
 
-          <a href="#who-we-are" class="scroll-indicator" aria-label="Scroll to Who We Are">
+          <a href="#who-we-are" class="scroll-indicator" aria-label="Scroll down to explore">
             <span class="scroll-indicator__track" aria-hidden="true">
               <span class="scroll-indicator__bar"></span>
             </span>
@@ -163,8 +172,22 @@
       </div>
     </section>
 
+    <!-- QUICK SECTION JUMP BAR (EASY NAVIGATION ON PHONE & LAPTOP) -->
+    <nav class="quick-jump" aria-label="Quick section links">
+      <div class="container quick-jump__inner">
+        <span class="quick-jump__label">Jump to:</span>
+        <a href="#who-we-are" class="quick-jump__link">Who We Are</a>
+        <a href="#services" class="quick-jump__link">Services</a>
+        <a href="#why-vayu" class="quick-jump__link">Why Vayu</a>
+        <a href="#approach" class="quick-jump__link">How We Work</a>
+        <a href="#selected-work" class="quick-jump__link">Our Work</a>
+        <a href="#industries" class="quick-jump__link">Industries</a>
+        <a href="contact.html" class="quick-jump__link" style="border-color:var(--accent);color:#fff;">Start a Project</a>
+      </div>
+    </nav>
+
     <!-- SECTION B: WHO WE ARE -->
-    <section class="section section--border-top" id="who-we-are" aria-labelledby="who-heading">
+    <section class="section" id="who-we-are" aria-labelledby="who-heading">
       <div class="container">
         <div class="intro-grid">
           <div class="intro-copy" data-reveal="fade-up">
@@ -174,21 +197,21 @@
               <span class="text-accent">IMPACT FOLLOWS.</span>
             </h2>
             <p class="lead-copy">
-              We are Vayu Media Network, a creative digital agency helping businesses build, manage, and grow their digital presence through strategic thinking, compelling content, and creative execution.
+              We are Vayu Media Network, a creative digital agency helping businesses build, manage, and grow their online presence through clear thinking, great content, and strong design.
             </p>
             <div class="intro-principles">
               <div>
-                <div class="intro-principle__label">Global Standard</div>
-                <p class="intro-principle__text">Crafted with international creative direction, architectural discipline, and commercial production quality.</p>
+                <div class="intro-principle__label">Global Quality</div>
+                <p class="intro-principle__text">Modern design, sharp photography, and clean marketing built to compete anywhere in the world.</p>
               </div>
               <div>
-                <div class="intro-principle__label">Rooted in Nepal</div>
-                <p class="intro-principle__text">Deeply attuned to Nepali culture, emerging markets, and businesses scaling from Kathmandu to the world.</p>
+                <div class="intro-principle__label">Based in Nepal</div>
+                <p class="intro-principle__text">We know local Nepali customers well and help both local and global brands grow online.</p>
               </div>
             </div>
             <div>
               <a href="about.html" class="btn btn--ghost">
-                Read Our Philosophy
+                Learn More About Us
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
               </a>
             </div>
@@ -198,22 +221,22 @@
             <div class="editorial-frame reveal-mask" data-reveal="mask">
               <img
                 src="assets/images/who_we_are_studio.webp"
-                alt="Minimalist concrete creative studio table with matte black cinema lens, dark linen books, and tactile stone material swatches in warm sunlight"
+                alt="Modern creative studio workspace with camera lens, design books, and material samples"
                 loading="lazy"
                 decoding="async"
                 data-parallax
               />
             </div>
             <div class="editorial-caption">
-              <span>Vayu Studio Discipline</span>
-              <span>Brand · Production · Growth</span>
+              <span>Vayu Media Network Studio</span>
+              <span>Brand · Content · Growth</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION C: WHAT WE DO (INTERACTIVE SERVICES STAGE) -->
+    <!-- SECTION C: WHAT WE DO (INTERACTIVE SERVICES) -->
     <section class="section section--alt section--border-top" id="services" aria-labelledby="services-heading">
       <div class="container">
         <div class="section-header" data-reveal="fade-up">
@@ -224,9 +247,9 @@
             </h2>
           </div>
           <div class="section-header__aside">
-            <p class="body-copy">Five interconnected disciplines operating under one roof so your strategy, visuals, and channels move in unison.</p>
+            <p class="body-copy">Five connected services under one roof so your brand, social pages, and ads all work together.</p>
             <a href="services.html" class="btn btn--ghost">
-              Explore All Services
+              See All Services
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
             </a>
           </div>
@@ -238,7 +261,8 @@
               <div class="service-row__num">01</div>
               <div class="service-row__body">
                 <h3 class="service-row__title">Digital Brand Presence</h3>
-                <p class="service-row__desc">Brand positioning, digital identity, professional website presence, and brand consistency.</p>
+                <p class="service-row__desc">Brand look, clear messaging, modern websites, and a clean style across all platforms.</p>
+                <a href="services.html#digital-brand-presence" class="service-row__action">Explore Service →</a>
               </div>
               <a href="services.html#digital-brand-presence" class="service-row__arrow" aria-label="Explore Digital Brand Presence">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M7 17L17 7M7 7h10v10"/></svg>
@@ -249,7 +273,8 @@
               <div class="service-row__num">02</div>
               <div class="service-row__body">
                 <h3 class="service-row__title">Social Media Management</h3>
-                <p class="service-row__desc">Instagram, Facebook, TikTok, LinkedIn, community management, content publishing, and scheduling.</p>
+                <p class="service-row__desc">Instagram, Facebook, TikTok, LinkedIn, daily posting, scheduling, and community replies.</p>
+                <a href="services.html#social-media-management" class="service-row__action">Explore Service →</a>
               </div>
               <a href="services.html#social-media-management" class="service-row__arrow" aria-label="Explore Social Media Management">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M7 17L17 7M7 7h10v10"/></svg>
@@ -260,7 +285,8 @@
               <div class="service-row__num">03</div>
               <div class="service-row__body">
                 <h3 class="service-row__title">Content Creation</h3>
-                <p class="service-row__desc">Commercial photography, videography, reels, graphic design, creative campaigns, and visual storytelling.</p>
+                <p class="service-row__desc">Commercial photos, videos, short reels, graphic design, and creative brand campaigns.</p>
+                <a href="services.html#content-creation" class="service-row__action">Explore Service →</a>
               </div>
               <a href="services.html#content-creation" class="service-row__arrow" aria-label="Explore Content Creation">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M7 17L17 7M7 7h10v10"/></svg>
@@ -271,7 +297,8 @@
               <div class="service-row__num">04</div>
               <div class="service-row__body">
                 <h3 class="service-row__title">Digital Marketing</h3>
-                <p class="service-row__desc">Digital advertising, paid social campaigns, audience targeting, campaign optimization, and analytics.</p>
+                <p class="service-row__desc">Online ads, paid social campaigns, smart audience targeting, testing, and clear reports.</p>
+                <a href="services.html#digital-marketing" class="service-row__action">Explore Service →</a>
               </div>
               <a href="services.html#digital-marketing" class="service-row__arrow" aria-label="Explore Digital Marketing">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M7 17L17 7M7 7h10v10"/></svg>
@@ -282,7 +309,8 @@
               <div class="service-row__num">05</div>
               <div class="service-row__body">
                 <h3 class="service-row__title">Content Strategy &amp; Management</h3>
-                <p class="service-row__desc">Content calendars, copywriting, campaign planning, content publishing, and brand storytelling.</p>
+                <p class="service-row__desc">Monthly content plans, clear writing, campaign ideas, and smooth publishing.</p>
+                <a href="services.html#content-strategy-management" class="service-row__action">Explore Service →</a>
               </div>
               <a href="services.html#content-strategy-management" class="service-row__arrow" aria-label="Explore Content Strategy and Management">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M7 17L17 7M7 7h10v10"/></svg>
@@ -292,11 +320,11 @@
 
           <div class="services-preview" aria-live="polite">
             <div class="services-preview__frame">
-              <img src="assets/images/service_brand_presence.webp" alt="Brand identity stationery and packaging prototypes on dark stone" class="services-preview__img is-active" data-preview-index="01" loading="lazy" decoding="async" />
-              <img src="assets/images/service_social_media.webp" alt="Cinema gimbal rig filming espresso pour for vertical social media production" class="services-preview__img" data-preview-index="02" loading="lazy" decoding="async" />
-              <img src="assets/images/service_content_creation.webp" alt="Cinematographer operating cinema camera on studio dolly beneath tungsten key light" class="services-preview__img" data-preview-index="03" loading="lazy" decoding="async" />
-              <img src="assets/images/service_digital_marketing.webp" alt="Dark minimalist strategy workspace with warm architect lamp and prism light beam" class="services-preview__img" data-preview-index="04" loading="lazy" decoding="async" />
-              <img src="assets/images/service_content_strategy.webp" alt="Art direction moodboard with photography contact sheets, loupe magnifier, and linen journal" class="services-preview__img" data-preview-index="05" loading="lazy" decoding="async" />
+              <img src="assets/images/service_brand_presence.webp" alt="Minimalist dark stationery and packaging prototypes on stone" class="services-preview__img is-active" data-preview-index="01" loading="lazy" decoding="async" />
+              <img src="assets/images/service_social_media.webp" alt="Studio camera rig filming coffee pour for social media" class="services-preview__img" data-preview-index="02" loading="lazy" decoding="async" />
+              <img src="assets/images/service_content_creation.webp" alt="Filmmaker operating a cinema camera in a dark studio" class="services-preview__img" data-preview-index="03" loading="lazy" decoding="async" />
+              <img src="assets/images/service_digital_marketing.webp" alt="Dark desk with warm lamp and clean orange prism light" class="services-preview__img" data-preview-index="04" loading="lazy" decoding="async" />
+              <img src="assets/images/service_content_strategy.webp" alt="Printed photo sheets, loupe, and notebook on a dark studio table" class="services-preview__img" data-preview-index="05" loading="lazy" decoding="async" />
             </div>
             <div class="services-preview__meta">
               <span id="service-preview-caption">01 — Digital Brand Presence</span>
@@ -307,7 +335,7 @@
       </div>
     </section>
 
-    <!-- SECTION D: WHY VAYU — EDITORIAL MANIFESTO LEDGER -->
+    <!-- SECTION D: WHY VAYU -->
     <section class="section section--border-top" id="why-vayu" aria-labelledby="why-heading">
       <div class="container">
         <div class="why-grid">
@@ -318,11 +346,11 @@
               <span class="text-accent">A CREATIVE PARTNER.</span>
             </h2>
             <p class="lead-copy">
-              Disjointed freelancers produce fragmented brands. We embed closely with founders and leadership teams to align commercial clarity with bold visual craft.
+              Working with too many separate people makes your brand feel messy. We work closely with your team so your ideas, visuals, and growth all move in one direction.
             </p>
             <div>
               <a href="contact.html" class="btn btn--outline btn--magnetic">
-                Discuss Your Brand
+                Talk About Your Brand
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
               </a>
             </div>
@@ -330,57 +358,57 @@
 
           <div class="why-pillars" data-reveal="stagger-group">
             <article class="why-item" data-reveal="stagger-item">
-              <span class="why-item__index">I / DIRECTION</span>
-              <h3 class="why-item__title">Strategy before execution.</h3>
-              <p class="why-item__desc">Before a single frame is shot or a campaign goes live, we define the audience, positioning, and commercial objective driving the work.</p>
+              <span class="why-item__index">01 / PLAN FIRST</span>
+              <h3 class="why-item__title">Plan before we create.</h3>
+              <p class="why-item__desc">Before we shoot a photo or run an ad, we make sure we understand your customers and your main business goals.</p>
             </article>
 
             <article class="why-item" data-reveal="stagger-item">
-              <span class="why-item__index">II / CRAFT</span>
-              <h3 class="why-item__title">Creativity with purpose.</h3>
-              <p class="why-item__desc">Aesthetics are never decoration. Every visual, transition, and headline is engineered to earn attention and build lasting brand memory.</p>
+              <span class="why-item__index">02 / PURPOSE</span>
+              <h3 class="why-item__title">Creativity with a clear goal.</h3>
+              <p class="why-item__desc">Good design is not just to look nice. Every visual and headline is made to grab attention and bring real results.</p>
             </article>
 
             <article class="why-item" data-reveal="stagger-item">
-              <span class="why-item__index">III / COHERENCE</span>
-              <h3 class="why-item__title">Consistent brand communication.</h3>
-              <p class="why-item__desc">Your website, Instagram feed, commercial films, and paid campaigns speak with one unmistakable voice and visual signature.</p>
+              <span class="why-item__index">03 / ONE VOICE</span>
+              <h3 class="why-item__title">A clear, steady brand style.</h3>
+              <p class="why-item__desc">Your website, Instagram, videos, and ads all share one clean look and friendly voice people recognize fast.</p>
             </article>
 
             <article class="why-item" data-reveal="stagger-item">
-              <span class="why-item__index">IV / INTEGRATION</span>
-              <h3 class="why-item__title">Integrated digital solutions.</h3>
-              <p class="why-item__desc">Brand identity, production, social publishing, and performance marketing operate inside one unified creative ecosystem.</p>
+              <span class="why-item__index">04 / ALL IN ONE</span>
+              <h3 class="why-item__title">Everything in one place.</h3>
+              <p class="why-item__desc">Branding, photo and video shoots, social media, and digital ads are all handled smoothly by one team.</p>
             </article>
 
             <article class="why-item" data-reveal="stagger-item">
-              <span class="why-item__index">V / AUDIENCE</span>
-              <h3 class="why-item__title">Content designed for real audiences.</h3>
-              <p class="why-item__desc">We reject empty templates and generic trends — crafting culturally fluent storytelling made for the people who actually buy from you.</p>
+              <span class="why-item__index">05 / REAL PEOPLE</span>
+              <h3 class="why-item__title">Made for real customers.</h3>
+              <p class="why-item__desc">We skip boring templates and make fresh, honest content tailored for the people who actually buy from you.</p>
             </article>
 
             <article class="why-item" data-reveal="stagger-item">
-              <span class="why-item__index">VI / MOMENTUM</span>
-              <h3 class="why-item__title">Long-term growth mindset.</h3>
-              <p class="why-item__desc">Short-term spikes fade quickly. We build compounding brand equity and repeatable digital systems designed to mature with your business.</p>
+              <span class="why-item__index">06 / LONG TERM</span>
+              <h3 class="why-item__title">Built for steady growth.</h3>
+              <p class="why-item__desc">Quick hype fades fast. We help you build a trusted brand that keeps growing month after month.</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION E: OUR APPROACH — CONNECTED ANIMATED TIMELINE -->
+    <!-- SECTION E: OUR APPROACH -->
     <section class="section section--alt section--border-top" id="approach" aria-labelledby="approach-heading">
       <div class="container">
         <div class="section-header" data-reveal="fade-up">
           <div class="section-header__main">
-            <span class="eyebrow">Our Approach</span>
+            <span class="eyebrow">How We Work</span>
             <h2 class="display-xl" id="approach-heading">
               FROM FIRST IDEA TO<br/>DIGITAL IMPACT.
             </h2>
           </div>
           <div class="section-header__aside">
-            <p class="body-copy">A disciplined four-stage creative workflow designed to turn raw ambition into a clear, enduring market presence.</p>
+            <p class="body-copy">Four simple steps that take your brand from first idea to real online growth.</p>
           </div>
         </div>
 
@@ -394,35 +422,35 @@
               <span class="timeline-step__node" aria-hidden="true"></span>
               <div class="timeline-step__num">01</div>
               <h3 class="timeline-step__title">Discover</h3>
-              <p class="timeline-step__desc">Understand the business, audience, objectives, and market landscape before defining creative boundaries.</p>
+              <p class="timeline-step__desc">We learn about your business, your customers, your goals, and your market.</p>
             </article>
 
             <article class="timeline-step">
               <span class="timeline-step__node" aria-hidden="true"></span>
               <div class="timeline-step__num">02</div>
               <h3 class="timeline-step__title">Strategize</h3>
-              <p class="timeline-step__desc">Develop the creative direction, brand positioning, content architecture, and channel growth strategy.</p>
+              <p class="timeline-step__desc">We build a clear creative plan, brand direction, and content roadmap.</p>
             </article>
 
             <article class="timeline-step">
               <span class="timeline-step__node" aria-hidden="true"></span>
               <div class="timeline-step__num">03</div>
               <h3 class="timeline-step__title">Create</h3>
-              <p class="timeline-step__desc">Produce original photography, films, editorial campaigns, visual systems, and flagship digital experiences.</p>
+              <p class="timeline-step__desc">We produce original photos, videos, campaigns, designs, and modern websites.</p>
             </article>
 
             <article class="timeline-step">
               <span class="timeline-step__node" aria-hidden="true"></span>
               <div class="timeline-step__num">04</div>
               <h3 class="timeline-step__title">Grow</h3>
-              <p class="timeline-step__desc">Manage, publish, analyze, optimize, and continuously sharpen the digital presence for sustained momentum.</p>
+              <p class="timeline-step__desc">We post, manage, track results, and keep improving your digital presence.</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION F: SELECTED WORK — ASYMMETRICAL CONCEPT PORTFOLIO -->
+    <!-- SECTION F: SELECTED WORK -->
     <section class="section section--border-top" id="selected-work" aria-labelledby="work-heading">
       <div class="container">
         <div class="section-header" data-reveal="fade-up">
@@ -433,9 +461,9 @@
             </h2>
           </div>
           <div class="section-header__aside">
-            <p class="body-copy">Original studio concept directions showcasing how we approach identity, commercial art direction, and digital storytelling across sectors.</p>
+            <p class="body-copy">Tap or click any project below to view the full story, services, and photo gallery.</p>
             <a href="work.html" class="btn btn--ghost">
-              View Full Archive
+              See All Projects
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
             </a>
           </div>
@@ -443,7 +471,7 @@
 
         <div class="concept-disclaimer" data-reveal="fade-up">
           <strong>CONCEPT PROJECTS</strong>
-          <span>All projects below are original Vayu Media Network studio concept showcases created to demonstrate creative direction and production standards — never presented as past commercial clients.</span>
+          <span>These projects are original Vayu Media Network concept samples created to show our creative style and quality — not past client work.</span>
         </div>
 
         <div class="portfolio-grid" id="selected-work-grid"></div>
@@ -455,13 +483,13 @@
       <div class="container">
         <div class="section-header" data-reveal="fade-up">
           <div class="section-header__main">
-            <span class="eyebrow">Industries</span>
+            <span class="eyebrow">Industries We Help</span>
             <h2 class="display-xl" id="industries-heading">
               BUILT FOR AMBITIOUS<br/>BUSINESSES.
             </h2>
           </div>
           <div class="section-header__aside">
-            <p class="body-copy">Whether you are launching a flagship boutique retreat in Nepal or scaling a technology brand internationally, we adapt our craft to your market.</p>
+            <p class="body-copy">Whether you run a local business in Nepal or a global company, we shape our work to fit your industry.</p>
           </div>
         </div>
       </div>
@@ -493,7 +521,7 @@
             <span class="industry-cell__num">01</span>
             <div>
               <h3 class="industry-cell__name">Hospitality</h3>
-              <p class="industry-cell__note">Boutique hotels, mountain retreats, and destination brands crafted for international travelers.</p>
+              <p class="industry-cell__note">Hotels, resorts, and mountain retreats designed to attract local and international guests.</p>
             </div>
           </article>
 
@@ -501,7 +529,7 @@
             <span class="industry-cell__num">02</span>
             <div>
               <h3 class="industry-cell__name">Restaurants</h3>
-              <p class="industry-cell__note">Sensory culinary photography, reels, and local discovery campaigns that fill tables consistently.</p>
+              <p class="industry-cell__note">Fresh food photography, short reels, and local ads that bring more guests through your door.</p>
             </div>
           </article>
 
@@ -509,7 +537,7 @@
             <span class="industry-cell__num">03</span>
             <div>
               <h3 class="industry-cell__name">Fashion &amp; Lifestyle</h3>
-              <p class="industry-cell__note">Editorial lookbooks, seasonal launches, and culturally sharp social storytelling.</p>
+              <p class="industry-cell__note">Bold lookbooks, new collection shoots, and stylish social media storytelling.</p>
             </div>
           </article>
 
@@ -517,7 +545,7 @@
             <span class="industry-cell__num">04</span>
             <div>
               <h3 class="industry-cell__name">Education</h3>
-              <p class="industry-cell__note">Modern institutional positioning, student-first narratives, and enrollment-focused digital marketing.</p>
+              <p class="industry-cell__note">Clear websites, student stories, and online marketing for schools and colleges.</p>
             </div>
           </article>
 
@@ -525,7 +553,7 @@
             <span class="industry-cell__num">05</span>
             <div>
               <h3 class="industry-cell__name">Technology</h3>
-              <p class="industry-cell__note">Sharp product identity, clear technical storytelling, and B2B authority for software and hardware teams.</p>
+              <p class="industry-cell__note">Clean brand design, easy-to-understand product messaging, and smart B2B marketing.</p>
             </div>
           </article>
 
@@ -533,7 +561,7 @@
             <span class="industry-cell__num">06</span>
             <div>
               <h3 class="industry-cell__name">Startups</h3>
-              <p class="industry-cell__note">Zero-to-one brand foundations, launch campaigns, and cohesive digital ecosystems built to scale.</p>
+              <p class="industry-cell__note">Complete brand setup, launch campaigns, and digital tools to help new businesses take off.</p>
             </div>
           </article>
 
@@ -541,7 +569,7 @@
             <span class="industry-cell__num">07</span>
             <div>
               <h3 class="industry-cell__name">Corporate Businesses</h3>
-              <p class="industry-cell__note">Executive digital presence modernization, LinkedIn leadership programs, and institutional trust.</p>
+              <p class="industry-cell__note">Modern company websites, strong LinkedIn pages, and clear brand communication.</p>
             </div>
           </article>
 
@@ -549,7 +577,7 @@
             <span class="industry-cell__num">08</span>
             <div>
               <h3 class="industry-cell__name">Retail &amp; Consumer Brands</h3>
-              <p class="industry-cell__note">Commercial product visuals, always-on social management, and conversion-focused paid campaigns.</p>
+              <p class="industry-cell__note">Sharp product photos, active social pages, and ads built to grow online and store sales.</p>
             </div>
           </article>
         </div>
@@ -565,12 +593,12 @@
 
       <div class="container cta-band__inner">
         <div class="cta-band__text" data-reveal="fade-up">
-          <span class="eyebrow eyebrow--accent">Start a Conversation</span>
+          <span class="eyebrow eyebrow--accent">Work With Us</span>
           <h2 class="display-hero" id="final-cta-heading">
             YOUR NEXT CHAPTER<br/>STARTS <span class="text-accent">HERE.</span>
           </h2>
           <p class="lead-copy">
-            Have a brand to build, a story to tell, or a business ready to grow? Let's create something meaningful.
+            Have a brand to build, a story to share, or a business ready to grow? Let's make something great together.
           </p>
         </div>
 
@@ -606,22 +634,23 @@
       <div class="footer-top">
         <div class="footer-brand">
           <a href="index.html" class="brand-logo" aria-label="Vayu Media Network">
-            <svg viewBox="0 0 210 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <g transform="translate(2, 3)">
-                <path d="M4 7C8 7 10.5 10.5 14 20.5L19.5 34L32.5 6.5C34.5 2.5 37.5 2 39.5 3.5" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M2 22C10.5 25.5 22.5 21 35 13C37.5 11.5 40 12.8 39 15.8" stroke="#FF5A1F" stroke-width="2.4" stroke-linecap="round"/>
-              </g>
-              <text x="50" y="23" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="20" letter-spacing="0.16em">VAYU</text>
-              <text x="51" y="36" fill="#A0A0A0" font-family="Inter, sans-serif" font-weight="500" font-size="8" letter-spacing="0.26em">MEDIA NETWORK</text>
+            <svg class="brand-logo__icon" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="46" height="46" rx="8" fill="#141414" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+              <path d="M9 12C13 12 15.5 15.5 19 25.5L23.5 36.5L35 12C36.8 8.5 39.2 8 41 9.2" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7 25.5C15 28.8 25.8 24.8 37 17.2C39.2 15.8 41.2 17 40.4 19.6" stroke="#FF5A1F" stroke-width="2.5" stroke-linecap="round"/>
             </svg>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name">VAYU</span>
+              <span class="brand-logo__sub">MEDIA NETWORK</span>
+            </span>
           </a>
           <p class="footer-brand__desc">
-            Creative digital growth partner helping ambitious businesses in Nepal and worldwide establish, manage, and scale an unmistakable digital presence.
+            A creative digital agency helping businesses in Nepal and worldwide build strong brands, great content, and steady online growth.
           </p>
         </div>
 
         <div>
-          <h3 class="footer-col__title">Navigation</h3>
+          <h3 class="footer-col__title">Pages</h3>
           <ul class="footer-list">
             <li><a href="index.html" class="footer-link">Home</a></li>
             <li><a href="about.html" class="footer-link">About</a></li>
@@ -643,11 +672,11 @@
         </div>
 
         <div>
-          <h3 class="footer-col__title">Connect</h3>
+          <h3 class="footer-col__title">Contact</h3>
           <ul class="footer-list">
             <li>
               <a href="mailto:hello@vayumedianetwork.com" class="footer-link" data-config-email>hello@vayumedianetwork.com</a>
-              <span class="footer-contact-note">Editable agency email</span>
+              <span class="footer-contact-note">Editable email placeholder</span>
             </li>
             <li>
               <a href="tel:+977010000000" class="footer-link" data-config-phone>+977 01-000-0000</a>
@@ -666,7 +695,7 @@
 
         <div class="powered-by" id="vayu-technology-labs">
           <span class="powered-by__mark">
-            <img src="assets/graphics/vayu-tech-labs-mark.webp" alt="Vayu Technology Labs emblem" loading="lazy" width="32" height="32" />
+            <img src="assets/graphics/vayu-tech-labs-mark.webp" alt="Vayu Technology Labs emblem" loading="lazy" width="36" height="36" />
           </span>
           <span class="powered-by__text">
             <span class="powered-by__label">Powered by</span>
@@ -677,12 +706,10 @@
     </div>
   </footer>
 
-  <!-- Motion Libraries (Free Open-Source CDN, Graceful Fallback) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
 
-  <!-- Data & Application Modules -->
   <script src="data/site-config.js" defer></script>
   <script src="data/services.js" defer></script>
   <script src="data/portfolio.js" defer></script>

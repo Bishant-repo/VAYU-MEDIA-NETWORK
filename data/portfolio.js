@@ -1,9 +1,6 @@
 /**
- * VAYU MEDIA NETWORK — Concept Portfolio Archive
- * ----------------------------------------------
- * HONESTY NOTICE: All entries below are internal studio CONCEPT PROJECTS created to
- * demonstrate Vayu Media Network's creative direction, visual capability, and strategic
- * thinking across industries. They are clearly labeled as CONCEPT PROJECTS across the UI.
+ * VAYU MEDIA NETWORK — Concept Portfolio Projects (Simple, Clear English)
+ * All projects below are studio CONCEPT PROJECTS clearly labeled for honesty.
  */
 window.VAYU_PORTFOLIO = [
   {
@@ -12,44 +9,44 @@ window.VAYU_PORTFOLIO = [
     isConcept: true,
     badge: "CONCEPT PROJECT",
     name: "KATHA RETREATS",
-    subtitle: "Himalayan Sanctuary Brand World & Digital Flagship",
+    subtitle: "Boutique Mountain Hotel Brand & Website Concept",
     category: "hospitality",
     industry: "Hospitality",
-    locationContext: "Nepal — Concept Exploration",
+    locationContext: "Nepal — Concept Project",
     year: "2026",
     layoutSize: "featured-wide",
     creativeDirection:
-      "Quiet Himalayan architectural minimalism — pairing twilight stone textures, carved timber shadows, and unhurried visual pacing to speak to discerning international travelers.",
+      "Calm evening light, natural Nepali stone and wood, and clean photography that appeals to travelers from around the world.",
     services: [
       "Digital Brand Presence",
       "Content Creation",
       "Content Strategy & Management"
     ],
     description:
-      "A comprehensive brand and digital storytelling concept for a boutique mountain sanctuary set along Nepal's terraced foothills. Designed to move Nepali hospitality beyond brochure-style tourism marketing into the visual league of world-class architectural retreats.",
+      "A brand and digital concept for a peaceful mountain retreat in Nepal. Created to show how local hospitality brands can look just as refined as top international resorts.",
     challenge:
-      "Luxury travelers researching Nepal rarely encounter digital brand experiences that match the stillness, craftsmanship, and architectural warmth of the properties themselves.",
+      "Many great hotels and retreats in Nepal have websites that feel outdated and do not show the true beauty of the place.",
     approach:
-      "We crafted an editorial identity anchored in dusk light, tactile local materials, and sensory rituals — combining atmospheric architectural photography with a slow-scrolled web experience and seasonal journal.",
+      "We built a warm visual style around evening mountain light, local tea craft, and clean website storytelling that invites guests to book.",
     deliverables: [
-      "Brand Positioning & Visual System",
-      "Architectural & Still-Life Art Direction",
-      "Flagship Digital Experience Concept",
-      "Editorial Social Media Grid & Seasonal Campaign"
+      "Brand Identity & Visual Look",
+      "Hotel & Lifestyle Photo Direction",
+      "Modern Website Concept",
+      "Social Media Grid & Launch Plan"
     ],
     heroImage: "assets/images/project_katha_hero.webp",
     heroAlt:
-      "Twilight architectural view of a Himalayan stone-and-timber boutique retreat with a glowing sunken firepit overlooking misty terraced hills",
+      "Stone and wood mountain retreat in Nepal at dusk with a glowing firepit and misty hills behind it",
     gallery: [
       {
         src: "assets/images/project_katha_hero.webp",
-        alt: "Himalayan stone-and-timber sanctuary terrace at blue hour with glowing firepit",
-        caption: "01 / Dusk Architectural Key Visual — Establishing Atmosphere & Place"
+        alt: "Mountain retreat terrace at evening with warm firelight and hills",
+        caption: "01 / Evening Retreat View — Setting the Mood"
       },
       {
         src: "assets/images/project_katha_detail.webp",
-        alt: "Matte black Nepalese clay teapot with morning steam on dark slate beside raw linen",
-        caption: "02 / Tactile Ritual Study — Craft, Tea Ceremony & Natural Light"
+        alt: "Handmade black clay teapot with warm steam on dark stone",
+        caption: "02 / Morning Tea Detail — Local Craft & Warm Light"
       }
     ]
   },
@@ -59,44 +56,44 @@ window.VAYU_PORTFOLIO = [
     isConcept: true,
     badge: "CONCEPT PROJECT",
     name: "SOLA BOTANICALS",
-    subtitle: "Contemporary Skincare & Lifestyle Launch Campaign",
+    subtitle: "Natural Skincare & Lifestyle Campaign Concept",
     category: "lifestyle",
     industry: "Fashion & Lifestyle",
-    locationContext: "South Asia & Global — Concept Exploration",
+    locationContext: "South Asia & Global — Concept Project",
     year: "2026",
     layoutSize: "portrait-tall",
     creativeDirection:
-      "Sun-drenched botanical shadow play on volcanic stone and natural skin — celebrating raw ingredients and unretouched warmth over clinical beauty clichés.",
+      "Warm sunlight, natural stone textures, and real skin — keeping the look honest and fresh instead of overly edited.",
     services: [
       "Content Creation",
       "Social Media Management",
       "Digital Marketing"
     ],
     description:
-      "A launch campaign and visual direction concept for an artisanal botanical skincare label. Built around warm terracotta lighting, sculptural smoked-amber packaging, and honest editorial portraiture tailored for high-retention social storytelling.",
+      "A product launch campaign concept for a natural botanical skincare brand. Combines warm product photography with real human portraits designed to stand out on Instagram and TikTok.",
     challenge:
-      "Modern skincare audiences are fatigued by sterile white backgrounds and overly polished stock beauty ads that blend into every feed.",
+      "Most skincare ads use plain white backgrounds and heavy editing, making every brand look the same on social feeds.",
     approach:
-      "We developed a tactile, earth-toned campaign system uniting macro product stills with golden-hour human portraiture and modular short-form social narratives.",
+      "We paired rich dark-glass product shots with golden-hour portraits and short social videos that feel natural and warm.",
     deliverables: [
-      "Campaign Creative Direction",
-      "Commercial Product & Editorial Portrait Photography",
-      "Paid Social Launch Creative Suite",
+      "Campaign Creative Idea",
+      "Product & Portrait Photography",
+      "Paid Social Ad Visuals",
       "Instagram & TikTok Launch Calendar"
     ],
     heroImage: "assets/images/project_sola_hero.webp",
     heroAlt:
-      "Two smoked amber glass botanical skincare bottles on rough volcanic basalt stone illuminated by warm terracotta leaf shadows",
+      "Two dark amber skincare bottles resting on rough stone in warm sunlight with leaf shadows",
     gallery: [
       {
         src: "assets/images/project_sola_hero.webp",
-        alt: "Amber apothecary bottles resting on dark volcanic stone in terracotta sunlight",
-        caption: "01 / Hero Product Direction — Basalt Texture & Botanical Shadow"
+        alt: "Amber skincare bottles on dark stone with warm sunlight",
+        caption: "01 / Hero Product Photo — Natural Light & Stone"
       },
       {
         src: "assets/images/project_sola_detail.webp",
-        alt: "Close-up editorial portrait in warm golden-hour rim light with subtle leaf shadows",
-        caption: "02 / Campaign Portraiture — Natural Light & Unfiltered Texture"
+        alt: "Close-up natural portrait in warm golden sunlight",
+        caption: "02 / Campaign Portrait — Real Skin & Soft Shadows"
       }
     ]
   },
@@ -106,44 +103,44 @@ window.VAYU_PORTFOLIO = [
     isConcept: true,
     badge: "CONCEPT PROJECT",
     name: "KINETIK LABS",
-    subtitle: "Precision Technology & Optical Hardware Identity",
+    subtitle: "Modern Tech Startup Brand & Launch Concept",
     category: "technology",
     industry: "Technology",
-    locationContext: "International — Concept Exploration",
+    locationContext: "International — Concept Project",
     year: "2026",
     layoutSize: "landscape-standard",
     creativeDirection:
-      "Low-key industrial precision — obsidian surfaces, razor-thin light edges, and restrained technical typography inspired by cinema optics and precision engineering.",
+      "Clean matte-black hardware photography, sharp lighting, and simple, confident messaging built for modern tech buyers.",
     services: [
       "Digital Brand Presence",
       "Digital Marketing",
       "Content Creation"
     ],
     description:
-      "An identity and product launch concept for a modern technology startup building creator-focused hardware and digital tools. Strips away generic neon SaaS tropes in favor of disciplined industrial design photography and sharp product storytelling.",
+      "A brand identity and product launch concept for a technology startup building tools for creators. Skips generic neon tech clichés for clean product shots and clear messaging.",
     challenge:
-      "Emerging technology brands frequently default to identical purple gradients and generic 3D renders, failing to convey engineering rigor.",
+      "New tech startups often use the same bright gradients and confusing buzzwords, making it hard to look serious and reliable.",
     approach:
-      "We anchored the brand in tactile dark-studio hardware photography, concise technical copy, and targeted performance launch assets for LinkedIn and creator communities.",
+      "We focused on sharp dark-studio product photos, plain-English benefits, and targeted LinkedIn launch ads.",
     deliverables: [
-      "Technology Brand Positioning & Identity System",
-      "Dark-Studio Hardware Photography Direction",
-      "Product Launch Web Architecture",
-      "Performance Launch Campaign Strategy"
+      "Startup Brand Identity & Style",
+      "Dark-Studio Product Photography",
+      "Product Launch Website Design",
+      "Paid Launch Ad Plan"
     ],
     heroImage: "assets/images/project_kinetik_hero.webp",
     heroAlt:
-      "Low-key macro studio photograph of a matte-black 85mm optical lens barrel with a subtle crimson-orange precision ring",
+      "Close-up of a sleek black 85mm camera lens with a thin orange line in a dark studio",
     gallery: [
       {
         src: "assets/images/project_kinetik_hero.webp",
-        alt: "Matte black precision optical hardware detail in low-key dark studio light",
-        caption: "01 / Hardware Precision — Macro Surface & Specular Edge Study"
+        alt: "Matte black camera lens detail in dark studio lighting",
+        caption: "01 / Product Detail — Clean Form & Sharp Light"
       },
       {
         src: "assets/images/project_kinetik_detail.webp",
-        alt: "Minimalist obsidian computing workstation emerging from deep studio shadow",
-        caption: "02 / Product Atmosphere — Controlled Light & Form Discipline"
+        alt: "Minimalist dark laptop softly lit in a black studio",
+        caption: "02 / Launch Mood — Simple, Modern & Focused"
       }
     ]
   },
@@ -153,44 +150,44 @@ window.VAYU_PORTFOLIO = [
     isConcept: true,
     badge: "CONCEPT PROJECT",
     name: "ROAST & EMBER",
-    subtitle: "Specialty Coffee Roastery & Culinary Brand Campaign",
+    subtitle: "Specialty Coffee & Cafe Campaign Concept",
     category: "food-beverage",
     industry: "Restaurants & F&B",
-    locationContext: "Kathmandu — Concept Exploration",
+    locationContext: "Kathmandu — Concept Project",
     year: "2026",
     layoutSize: "landscape-standard",
     creativeDirection:
-      "Sensory commercial craft — rich crema, brushed steel machinery, and moody contrast that makes viewers almost smell the roast through the screen.",
+      "Rich close-up coffee pours, warm contrast, and lively short-form videos that make viewers want to visit right away.",
     services: [
       "Content Creation",
       "Social Media Management",
       "Content Strategy & Management"
     ],
     description:
-      "A food and beverage commercial campaign concept designed for an independent specialty roastery and all-day dining space. Built to turn everyday coffee rituals and kitchen craftsmanship into thumb-stopping social storytelling.",
+      "A food and drink marketing concept for an independent specialty coffee roastery and café. Turns daily coffee making into eye-catching social posts and reels.",
     challenge:
-      "Kathmandu's vibrant café and dining scene is crowded with bright, casual smartphone snaps that make distinct venues look interchangeable.",
+      "Cafés and restaurants in busy cities often post quick phone photos that blend into the crowd.",
     approach:
-      "We framed every pour, extraction, and plating moment with deliberate commercial lighting and rhythmic reel pacing — pairing appetite appeal with a recognizable brand voice.",
+      "We used crisp close-up photography, rhythmic video reels, and local social ads to bring more foot traffic into the café.",
     deliverables: [
-      "Commercial F&B Photography & Short-Form Reels",
-      "Monthly Social Media Content System",
-      "Menu & Seasonal Release Storytelling",
-      "Local Discovery Paid Social Campaigns"
+      "Coffee & Food Photography & Reels",
+      "Monthly Social Media Management",
+      "Menu & Seasonal Promo Posts",
+      "Local Social Ad Campaigns"
     ],
     heroImage: "assets/images/project_ember_hero.webp",
     heroAlt:
-      "Macro commercial photograph of golden espresso extraction pouring from chrome portafilter into a glossy black ceramic cup",
+      "Close-up of rich golden espresso pouring into a glossy black cup",
     gallery: [
       {
         src: "assets/images/project_ember_hero.webp",
-        alt: "Rich espresso extraction pouring into black stoneware cup",
-        caption: "01 / Signature Extraction — Sensory Macro Campaign Frame"
+        alt: "Rich espresso pouring into a dark cup",
+        caption: "01 / Signature Pour — Close-Up Campaign Shot"
       },
       {
         src: "assets/images/project_ember_detail.webp",
-        alt: "Commercial espresso bar machinery pulling twin shots in warm cafe lighting",
-        caption: "02 / Craft in Motion — Barista Ritual & Equipment Detail"
+        alt: "Espresso machine brewing fresh shots on a cafe counter",
+        caption: "02 / Behind the Bar — Daily Craft in Action"
       }
     ]
   },
@@ -200,44 +197,44 @@ window.VAYU_PORTFOLIO = [
     isConcept: true,
     badge: "CONCEPT PROJECT",
     name: "MERIDIAN ADVISORY",
-    subtitle: "Corporate Digital Presence & Thought Leadership System",
+    subtitle: "Corporate Website & Digital Brand Refresh Concept",
     category: "corporate",
     industry: "Corporate",
-    locationContext: "Regional & International — Concept Exploration",
+    locationContext: "Regional & International — Concept Project",
     year: "2026",
     layoutSize: "featured-wide",
     creativeDirection:
-      "Architectural authority — bold geometric perspectives, structured editorial grids, and crisp typography projecting permanence and strategic clarity.",
+      "Strong architectural photos, clean page structure, and clear writing that builds instant trust with corporate partners.",
     services: [
       "Digital Brand Presence",
       "Content Strategy & Management",
       "Digital Marketing"
     ],
     description:
-      "A complete digital presence transformation concept for a multi-sector corporate advisory firm. Replaces outdated brochure websites and stiff corporate stock photos with confident architectural imagery and a sharp LinkedIn thought-leadership engine.",
+      "A digital refresh concept for a growing corporate advisory company. Replaces stiff stock photos and clunky pages with bold visuals and clear LinkedIn content.",
     challenge:
-      "Established corporate firms often lose high-value partnerships because their digital presence feels dated compared to their actual institutional expertise.",
+      "Many well-run corporate companies lose potential partners online because their website looks old compared to the real quality of their work.",
     approach:
-      "We designed a unified executive communication system: a modern architectural visual language, restructured digital touchpoints, and an ongoing LinkedIn editorial program.",
+      "We created a clean modern web presence, sharp company messaging, and a steady LinkedIn content plan for leadership.",
     deliverables: [
-      "Corporate Brand Refresh & Digital Guidelines",
-      "Executive LinkedIn & Editorial Content Strategy",
-      "Modern Corporate Website Architecture",
-      "B2B Audience Targeting & Campaign Analytics"
+      "Corporate Brand Refresh",
+      "LinkedIn Content Plan & Copywriting",
+      "Modern Company Website Layout",
+      "B2B Audience Ads & Tracking"
     ],
     heroImage: "assets/images/project_meridian_hero.webp",
     heroAlt:
-      "Dramatic upward architectural perspective of dark steel concentric glass dome framing a sunlit geometric brick tower",
+      "Upward view of a dark steel glass dome framing a tall brick tower",
     gallery: [
       {
         src: "assets/images/project_meridian_hero.webp",
-        alt: "Bold architectural glass and steel geometry surrounding heritage structure",
-        caption: "01 / Institutional Perspective — Structure, Scale & Permanence"
+        alt: "Modern glass and steel architecture framing a brick building",
+        caption: "01 / Bold Perspective — Trust & Scale"
       },
       {
         src: "assets/images/project_meridian_detail.webp",
-        alt: "Modern glass-and-steel architectural ceiling truss structure",
-        caption: "02 / Architectural System — Precision Grids & Transparency"
+        alt: "Clean glass and steel ceiling structure in a modern office building",
+        caption: "02 / Modern Space — Clear Structure & Openness"
       }
     ]
   }
